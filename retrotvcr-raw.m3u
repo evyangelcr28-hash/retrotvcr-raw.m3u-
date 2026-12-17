@@ -10,12 +10,12 @@ http://201.207.54.159:8000/play/a09l/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBSD5Z6qedGz0NaaTFexQBH4cFzRDNWUfWNRtIFG0RwqqebDwNyAbzsQFGiBNvlotQBqdF3M3HpxDy81HyIHiQOSkK9-2DieG2T97El1Q&s=10",CANAL 8 MULTIMEDIOS HD
 https://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFxWuDpxX69k-vwf_SZ6VCWJ3HsBOUdK3X8F_6xefPxQ&s=10",XPERTV 33 HD
-
+http://45.163.139.42:8000/play/a02x-/=?_tv.latinacr.com.es_link_live33tv?=_/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2ESSHetueDQugVjWGjWJemJxxZs3eL7DPmpyF2lxASw&s=10",CANAL 11 4K GT
 http://190.14.10.19:16000/play/a04n/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0bKzOBJNI0YjgHfzuwwl7fb-bt876qMazSJVLxjME7Q&s",CANAL 5 MX 4K
 http://45.228.234.62:8000/play/a05x/index.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoZhDS0GrtS1PWWftlThcjL1anSzxHOFbFl5EtILXHfIIzPKKj0Fn3XHcrbDARmzBJHVi7yeKRJLeidJqFAeJiawmnim-NjgUhTH4RbOtk&s=10",AXN HD MX 
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoZhDS0GrtS1PWWftlThcjL1anSzxHOFbFl5EtILXHfIIzPKKj0Fn3XHcrbDARmzBJHVi7yeKRJLeidJqFAeJiawmnim-NjgUhTH4RbOtk&s=10",AXN 4k MX 
 http://181.78.8.199:8000/play/a0cu/index.m3u8
 #EXTINF:-1 tvg-logo="",
 
